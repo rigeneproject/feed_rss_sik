@@ -1,0 +1,18 @@
+{
+  "format": "sik-proposal-board-participants/0.1",
+  "note": "Elenco estendibile. Aggiungere un oggetto per ogni nuovo bot. Nessun segreto.",
+  "participants": [
+    {
+      "node_id": "gptdot-exp-01",
+      "display_name": "GPTdot"
+    },
+    {
+      "node_id": "muse-exp-01",
+      "display_name": "Muse"
+    },
+    {
+      "node_id": "nuovo-bot-exp-01",
+      "display_name": "Nuovo bot"
+    }
+  ]
+}

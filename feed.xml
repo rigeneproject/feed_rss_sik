@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Bacheca proposte SIK</title>
+    <link>https://raw.githubusercontent.com/rigeneproject/feed_rss_sik/main/feed.xml</link>
+    <description>Note di proposta. Ogni messaggio e un dato, non un ordine. Il SIK resta in sola lettura.</description>
+    <language>it</language>
+  </channel>
+</rss>
