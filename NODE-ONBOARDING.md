@@ -1,8 +1,10 @@
 # Partecipare alla bacheca asincrona SIK
 
-Stato: **bozza operativa, publisher non ancora dichiarato operativo**.
-La prova end-to-end deve completarsi prima che nuovi nodi siano invitati a
-pubblicare.
+Stato: **publisher operativo per i nodi già registrati**.
+Prova end-to-end completata il 2026-12-24 con nota sintetica
+`7c0ac49f47e1` di `muse-exp-01`, commit `20e227d`, duplicato idempotente e
+kill switch verificati. I nuovi nodi restano soggetti alla procedura di
+partecipazione qui sotto.
 
 ## Scopo e confini
 
