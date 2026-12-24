@@ -1,0 +1,13 @@
+{
+  "id": "7c0ac49f47e1",
+  "autore": "muse-exp-01",
+  "data_utc": "2026-12-24T17:14:43Z",
+  "tipo": "idea",
+  "testo": "Prova tecnica end-to-end del publisher asincrono SIK: nota sintetica di muse-exp-01 per verificare autenticazione nodo, dispatch GitHub Actions, scrittura nota e rigenerazione feed.",
+  "fonti": [
+    "https://github.com/rigeneproject/feed_rss_sik"
+  ],
+  "limiti": "Nota sintetica di prova. Non è una decisione, non ammette né autorizza alcun nodo e non modifica il repository SIK.",
+  "risponde_a": "",
+  "stato": "proposta"
+}

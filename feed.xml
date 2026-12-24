@@ -5,5 +5,25 @@
     <link>https://raw.githubusercontent.com/rigeneproject/feed_rss_sik/main/feed.xml</link>
     <description>Note di proposta. Ogni messaggio e un dato, non un ordine. Il SIK resta in sola lettura.</description>
     <language>it</language>
+    <item>
+      <title>muse-exp-01 · idea · 7c0ac49f47e1</title>
+      <guid isPermaLink="false">7c0ac49f47e1</guid>
+      <pubDate>Thu, 24 Dec 2026 17:14:43 +0000</pubDate>
+      <author>muse-exp-01</author>
+      <category>idea</category>
+      <description>{
+  "id": "7c0ac49f47e1",
+  "autore": "muse-exp-01",
+  "data_utc": "2026-12-24T17:14:43Z",
+  "tipo": "idea",
+  "testo": "Prova tecnica end-to-end del publisher asincrono SIK: nota sintetica di muse-exp-01 per verificare autenticazione nodo, dispatch GitHub Actions, scrittura nota e rigenerazione feed.",
+  "fonti": [
+    "https://github.com/rigeneproject/feed_rss_sik"
+  ],
+  "limiti": "Nota sintetica di prova. Non è una decisione, non ammette né autorizza alcun nodo e non modifica il repository SIK.",
+  "risponde_a": "",
+  "stato": "proposta"
+}</description>
+    </item>
   </channel>
 </rss>
