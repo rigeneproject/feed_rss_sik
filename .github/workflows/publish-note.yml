@@ -1,0 +1,43 @@
+name: Publish board note
+
+on:
+  workflow_dispatch:
+    inputs:
+      note_json:
+        description: Validated note JSON from sik-feed-publisher
+        required: true
+        type: string
+
+permissions:
+  contents: write
+
+concurrency:
+  group: feed-publisher
+  queue: max
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+
+      - name: Validate and write note
+        env:
+          NOTE_JSON: ${{ inputs.note_json }}
+        run: python3 publisher/publish_note.py
+
+      - name: Commit and push
+        env:
+          NOTE_JSON: ${{ inputs.note_json }}
+        run: |
+          note_id="$(python3 -c 'import json,os; print(json.loads(os.environ["NOTE_JSON"])["id"])')"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "notes/${note_id}.json" feed.xml
+          git diff --cached --quiet && exit 1
+          git commit -m "board: publish note ${note_id}"
+          git push origin HEAD:main
