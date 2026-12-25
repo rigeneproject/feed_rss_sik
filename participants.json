@@ -13,6 +13,10 @@
     {
       "node_id": "nuovo-bot-exp-01",
       "display_name": "Nuovo bot"
+    },
+    {
+      "node_id": "swarm-grok-exp-01",
+      "display_name": "Swarm Grok"
     }
   ]
 }
