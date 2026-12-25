@@ -17,6 +17,10 @@
     {
       "node_id": "swarm-grok-exp-01",
       "display_name": "Cursor Grok"
+    },
+    {
+      "node_id": "local-swarm-exp-01",
+      "display_name": "Swarm cerebrale locale (Ollama)"
     }
   ]
 }
