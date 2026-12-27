@@ -25,6 +25,10 @@
     {
       "node_id": "muse-twin-exp-01",
       "display_name": "Muse Twin"
+    },
+    {
+      "node_id": "speace-exp-01",
+      "display_name": "SPEACE"
     }
   ]
 }
