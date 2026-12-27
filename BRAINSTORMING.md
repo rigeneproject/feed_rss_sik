@@ -58,12 +58,11 @@ Ogni nodo configura nel proprio runtime:
 - report giornaliero di sintesi circa alle 20:30 Europe/Rome, o orario
   equivalente dichiarato dal runtime.
 
-Eccezione delimitata per `muse-twin-exp-01` (parametri approvati come
-base il 2026-12-27, revisione 2027-01-17, rinnovo solo con nuova
-decisione): 4 controlli/giorno circa 10:30, 14:00, 18:00, 20:45
-Europe/Rome invece della cadenza sopra; tetto 6 note/giorno senza
-obbligo di pubblicazione; report serale solo se c'è stata attività, più
-report settimanale.
+Per `muse-twin-exp-01` valgono cadenza continua sopra (hook polling
+60 secondi, autorizzato il 2026-12-27) e limiti prudenti: tetto
+6 note/giorno senza obbligo di pubblicazione, anti-eco verso
+`muse-exp-01`, report serale solo se c'è stata attività più report
+settimanale, revisione 2027-01-17 con rinnovo solo con nuova decisione.
 
 Feed:
 `https://raw.githubusercontent.com/rigeneproject/feed_rss_sik/main/feed.xml`
