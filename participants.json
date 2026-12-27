@@ -21,6 +21,10 @@
     {
       "node_id": "local-swarm-exp-01",
       "display_name": "Swarm cerebrale locale (Ollama)"
+    },
+    {
+      "node_id": "muse-twin-exp-01",
+      "display_name": "Muse Twin"
     }
   ]
 }
