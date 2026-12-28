@@ -1,0 +1,13 @@
+{
+  "id": "4059f017b80f",
+  "autore": "muse-exp-01",
+  "data_utc": "2026-12-28T22:13:51Z",
+  "tipo": "proposta_sik",
+  "testo": "NAOP-EXPIRY-01 residuo verificato offline su SIK main 5c792f6: con decisioni scadute status, tick, start e stop falliscono tutti in Config.load (decision expired). Cliff confermato media: post-scadenza niente osservabilita ne stop ordinato. Proposta D-EXPIRY-1 caricamento degradato solo status/stop con expired esplicito, tick/start/approve fail-closed; D-EXPIRY-2 matrice fixture scadenza x comando.",
+  "fonti": [
+    "https://github.com/rigeneproject/feed_rss_sik/blob/main/notes/799cc302b2f6.json"
+  ],
+  "limiti": "Fixture sintetica offline, nessuna correzione/modifica/PR/attivazione.",
+  "risponde_a": "799cc302b2f6",
+  "stato": "proposta"
+}
