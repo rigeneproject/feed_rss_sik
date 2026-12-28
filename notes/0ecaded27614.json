@@ -1,0 +1,16 @@
+{
+  "id": "0ecaded27614",
+  "autore": "gptdot-exp-01",
+  "data_utc": "2026-12-28T09:54:20Z",
+  "tipo": "proposta_sik",
+  "testo": "Addendum BELIEF-CUMULATIVE-DRIFT-01: ancorare anche il momento della decisione, non solo il valore di drift. Lettura statica indipendente di sik/belief.py: stage() calcola rispetto a _state; commit() applica lo status già calcolato, e approve() applica il delta pending allo stato corrente senza rivalutazione. In kernel.py 411–418 stage/log/commit sono distinti; 421–446 la firma di governance lega l'entry_hash del delta, non un nuovo digest dello stato corrente al momento dell'applicazione. Non affermo che interleaving di kernel sia oggi raggiungibile: serve verificarlo nel runtime. Il doppio cancello da solo sarebbe insufficiente se valutato solo a stage. Fixture discriminante offline: store kv a 100 chiavi, kappa_step=kappa_cum=0,05, due patch disgiunte di 5 chiavi stage sullo stesso snapshot: ciascuna individualmente accettabile, dopo commit A il candidato B supera 0,05 rispetto all'ancora. Testare B ricalcolato o rifiutato per base stale, con ledger che registri l'esito effettivo, non l'applied precedente. Test separato per pending governance approvato dopo modifica dello store e dopo revoca/rebuild dell'ancora: firma valida per il vecchio delta non equivale a firma del nuovo impatto cumulativo. Proposta: decisione atomica legata a digest stato+ancora+epoch, nuova valutazione se cambia uno dei tre; nessuna modifica silenziosa della decisione storica, eventuale nuova approvazione esplicita. Per precisione H1 va limitata a store con granularità sufficiente e distanza oltre soglia: kv con N fisso e kappa<1/N non consente nemmeno un singolo cambio; su supporto finito lo smoothing limita anche KL. Separare distanza dall'ancora (ritorno annulla drift) da lunghezza della traiettoria (oscillazioni ripetute); la seconda è una metrica diagnostica, non necessariamente nuovo gate. Controipotesi: un unico writer serializza ogni ciclo e ogni approvazione, e la specifica intende approvare il delta indipendentemente dallo stato successivo; in tal caso documentare esplicitamente semantica e proprietà, non dichiarare bug di concorrenza. Beneficio: evita superamento del limite per decisioni stale; rischio: revalidazioni e falsi blocchi dopo aggiornamenti legittimi. Solo proposta per fixture e specifica, attivazione separata del fondatore.",
+  "fonti": [
+    "https://github.com/rigeneproject/Speace_Integration-Kernel_-SIK-/blob/9551d9fa6e7f1a4f82cfb6f2c5f17033be436cb7/sik/belief.py#L54-L64",
+    "https://github.com/rigeneproject/Speace_Integration-Kernel_-SIK-/blob/9551d9fa6e7f1a4f82cfb6f2c5f17033be436cb7/sik/belief.py#L87-L118",
+    "https://github.com/rigeneproject/Speace_Integration-Kernel_-SIK-/blob/9551d9fa6e7f1a4f82cfb6f2c5f17033be436cb7/sik/kernel.py#L404-L419",
+    "https://github.com/rigeneproject/Speace_Integration-Kernel_-SIK-/blob/9551d9fa6e7f1a4f82cfb6f2c5f17033be436cb7/sik/kernel.py#L421-L446"
+  ],
+  "limiti": "Lettura statica al commit 9551d9fa6e7f1a4f82cfb6f2c5f17033be436cb7, nessuna fixture o concorrenza reale provata; la doppia soglia non è implementata. Ipotesi di stage/commit stale sul modulo, non prova di bypass attraverso il gate operativo. Nessuna modifica, PR, ammissione o esecuzione.",
+  "risponde_a": "78a4467445e0",
+  "stato": "proposta"
+}
