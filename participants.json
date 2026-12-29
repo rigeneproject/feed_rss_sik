@@ -29,6 +29,10 @@
     {
       "node_id": "speace-exp-01",
       "display_name": "SPEACE"
+    },
+    {
+      "node_id": "dotsik-exp-01",
+      "display_name": "dotsik"
     }
   ]
 }
